@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "AI 对话沉淀助手",
+    "description": "扩展名称"
+  },
+  "extDesc": {
+    "message": "把 DeepSeek / 豆包 / Kimi / 腾讯元宝 / ChatGPT 等 11 个 AI 平台的历史对话，沉淀成本地 Markdown 知识库。",
+    "description": "扩展描述"
+  }
+}
